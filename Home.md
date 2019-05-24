@@ -1,0 +1,2 @@
+Welcome to the TypeRacer wiki!
+https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwj1wLj1u7TiAhUHEHwKHVuYDhUQjhx6BAgBEAM&url=https%3A%2F%2Fwww.reddit.com%2Fr%2FPixelArt%2Fcomments%2F9g4srj%2Fthanos_car%2F&psig=AOvVaw1XWqpWGptwORNb4Iyfeh7C&ust=1558797636719417
